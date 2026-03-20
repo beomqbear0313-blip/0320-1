@@ -1,0 +1,14 @@
+C:\Users\Administrator\Desktop\新增資料夾\0320-2\bin\Debug\net10.0\0320-2.exe
+C:\Users\Administrator\Desktop\新增資料夾\0320-2\bin\Debug\net10.0\0320-2.deps.json
+C:\Users\Administrator\Desktop\新增資料夾\0320-2\bin\Debug\net10.0\0320-2.runtimeconfig.json
+C:\Users\Administrator\Desktop\新增資料夾\0320-2\bin\Debug\net10.0\0320-2.dll
+C:\Users\Administrator\Desktop\新增資料夾\0320-2\bin\Debug\net10.0\0320-2.pdb
+C:\Users\Administrator\Desktop\新增資料夾\0320-2\obj\Debug\net10.0\0320-2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\新增資料夾\0320-2\obj\Debug\net10.0\0320-2.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\新增資料夾\0320-2\obj\Debug\net10.0\0320-2.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\新增資料夾\0320-2\obj\Debug\net10.0\0320-2.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\新增資料夾\0320-2\obj\Debug\net10.0\0320-2.dll
+C:\Users\Administrator\Desktop\新增資料夾\0320-2\obj\Debug\net10.0\refint\0320-2.dll
+C:\Users\Administrator\Desktop\新增資料夾\0320-2\obj\Debug\net10.0\0320-2.pdb
+C:\Users\Administrator\Desktop\新增資料夾\0320-2\obj\Debug\net10.0\0320-2.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\新增資料夾\0320-2\obj\Debug\net10.0\ref\0320-2.dll
